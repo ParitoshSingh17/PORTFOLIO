@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paritosh Pal Singh — Data Engineer</title>
+  <meta name="description" content="Paritosh Pal Singh — Data Engineer specializing in scalable pipelines, dimensional modelling, and ML/analytics infrastructure." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Layered background -->
+  <div class="bg-layer bg-grid" aria-hidden="true"></div>
+  <canvas id="bg-network" class="bg-layer" aria-hidden="true"></canvas>
+  <div class="bg-layer bg-gradient" aria-hidden="true"></div>
+  <div class="bg-layer bg-vignette" aria-hidden="true"></div>
+  <div class="mouse-halo" id="mouse-halo" aria-hidden="true"></div>
+
+  <!-- Top status bar -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span class="brand-mono">PPS://</span>
+      <span class="brand-name">paritosh.pal.singh</span>
+    </div>
+    <nav class="topnav">
+      <a href="#stage-01">Ingest</a>
+      <a href="#stage-02">Stack</a>
+      <a href="#stage-03">Pipeline</a>
+      <a href="#stage-04">Projects</a>
+      <a href="#stage-05">Contact</a>
+    </nav>
+    <div class="status">
+      <span class="status-dot"></span>
+      <span class="mono">SYSTEM&nbsp;ONLINE</span>
+    </div>
+  </header>
+
+  <!-- Left journey rail -->
+  <aside class="rail" aria-hidden="true">
+    <div class="rail-track">
+      <div class="rail-fill" id="rail-fill"></div>
+    </div>
+    <ol class="rail-stations" id="rail-stations">
+      <li data-target="stage-01"><span class="node"></span><span class="lbl"><em class="num">01</em><em class="key">INGEST</em></span></li>
+      <li data-target="stage-02"><span class="node"></span><span class="lbl"><em class="num">02</em><em class="key">STACK</em></span></li>
+      <li data-target="stage-03"><span class="node"></span><span class="lbl"><em class="num">03</em><em class="key">PIPELINE</em></span></li>
+      <li data-target="stage-04"><span class="node"></span><span class="lbl"><em class="num">04</em><em class="key">PROJECTS</em></span></li>
+      <li data-target="stage-05"><span class="node"></span><span class="lbl"><em class="num">05</em><em class="key">SERVE</em></span></li>
+    </ol>
+    <div class="rail-percent mono"><span id="rail-pct">00</span>%</div>
+  </aside>
+
+  <main>
+    <!-- ============================================================ -->
+    <!-- STAGE 01 — HERO / INGEST                                       -->
+    <!-- ============================================================ -->
+    <section id="stage-01" class="stage stage-hero" data-stage="01">
+      <div class="stage-meta">
+        <span class="mono pill">STAGE&nbsp;01&nbsp;/&nbsp;INGEST</span>
+        <span class="mono dim">source · cv.pdf → portfolio.html</span>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-left">
+          <p class="hero-eyebrow mono">// data engineer · toronto‑ottawa corridor</p>
+          <h1 class="hero-name">
+            <span class="word reveal" style="--d:0ms">Paritosh</span>
+            <span class="word reveal" style="--d:80ms">Pal</span>
+            <span class="word reveal accent" style="--d:160ms">Singh</span>
+          </h1>
+          <p class="hero-tagline">
+            I design scalable data pipelines, analytical models, and
+            production‑ready datasets — turning raw streams into trusted,
+            analytics‑ready surfaces.
+          </p>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <em class="stat-num" data-count="40">0</em><em class="stat-unit">%</em>
+              <span class="stat-label mono">reporting latency ↓</span>
+            </div>
+            <div class="stat">
+              <em class="stat-num" data-count="5">0</em><em class="stat-unit">M+</em>
+              <span class="stat-label mono">rows migrated</span>
+            </div>
+            <div class="stat">
+              <em class="stat-num" data-count="99.9">0</em><em class="stat-unit">%</em>
+              <span class="stat-label mono">pipeline uptime</span>
+            </div>
+            <div class="stat">
+              <em class="stat-num" data-count="20">0</em><em class="stat-unit">+</em>
+              <span class="stat-label mono">distributed nodes</span>
+            </div>
+          </div>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#stage-05">
+              <span>Open a channel</span>
+              <svg viewBox="0 0 24 24" width="14" height="14"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#stage-03">
+              <span>Read the pipeline</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right column: schematic terminal -->
+        <div class="hero-right">
+          <div class="schematic" role="img" aria-label="Pipeline schematic">
+            <div class="schematic-head mono">
+              <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+              <span class="schematic-title">/etc/pipelines/paritosh.yml</span>
+            </div>
+            <div class="schematic-body mono">
+              <pre id="terminal-out"></pre>
+            </div>
+            <div class="schematic-foot mono">
+              <span class="blip"></span> streaming · <span id="tps">2,341</span> events/s
+            </div>
+          </div>
+
+          <!-- Floating tech orbs -->
+          <div class="orbit-set" aria-hidden="true">
+            <span class="orb" style="--orb-x:18%;--orb-y:12%;--orb-d:6s">python</span>
+            <span class="orb" style="--orb-x:78%;--orb-y:24%;--orb-d:7s">spark</span>
+            <span class="orb" style="--orb-x:8%;--orb-y:62%;--orb-d:8s">kafka</span>
+            <span class="orb" style="--orb-x:84%;--orb-y:74%;--orb-d:9s">dbt</span>
+            <span class="orb" style="--orb-x:48%;--orb-y:90%;--orb-d:7.5s">snowflake</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-hint mono">
+        <span>scroll · descend the pipeline</span>
+        <svg viewBox="0 0 24 24" width="14" height="14"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- STAGE 02 — TECH STACK                                          -->
+    <!-- ============================================================ -->
+    <section id="stage-02" class="stage stage-stack" data-stage="02">
+      <div class="stage-head">
+        <span class="mono pill">STAGE&nbsp;02&nbsp;/&nbsp;STACK</span>
+        <h2 class="stage-title">Tools <em>in rotation</em></h2>
+        <p class="stage-sub">A working set across modelling, transport, orchestration and analytics —
+          chosen for what they let me ship, not what they sound like.</p>
+      </div>
+
+      <div class="stack-grid">
+        <article class="stack-card" data-cat="lang">
+          <header>
+            <span class="cat-num mono">.01</span>
+            <h3>Programming &amp; Storage</h3>
+          </header>
+          <ul class="chips">
+            <li>Python</li><li>SQL</li><li>MySQL</li>
+            <li>MongoDB</li><li>Vector&nbsp;DB</li><li>Snowflake</li>
+          </ul>
+        </article>
+
+        <article class="stack-card" data-cat="viz">
+          <header>
+            <span class="cat-num mono">.02</span>
+            <h3>Visualization</h3>
+          </header>
+          <ul class="chips">
+            <li>Power&nbsp;BI</li><li>Grafana</li><li>Tableau</li><li>Plotly</li><li>Seaborn</li>
+          </ul>
+        </article>
+
+        <article class="stack-card" data-cat="ml">
+          <header>
+            <span class="cat-num mono">.03</span>
+            <h3>ML &amp; Frameworks</h3>
+          </header>
+          <ul class="chips">
+            <li>TensorFlow</li><li>PyTorch</li><li>Scikit‑learn</li>
+            <li>Pandas</li><li>SciPy</li><li>NumPy</li><li>pySyft</li>
+          </ul>
+        </article>
+
+        <article class="stack-card" data-cat="ops">
+          <header>
+            <span class="cat-num mono">.04</span>
+            <h3>Platform &amp; Ops</h3>
+          </header>
+          <ul class="chips">
+            <li>Azure&nbsp;Databricks</li><li>Spark</li><li>Kafka</li><li>dbt</li>
+            <li>Docker</li><li>Git/GitHub</li><li>JIRA</li><li>RAG</li><li>LLM&nbsp;/&nbsp;Agentic&nbsp;AI</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- STAGE 03 — EXPERIENCE PIPELINE                                 -->
+    <!-- ============================================================ -->
+    <section id="stage-03" class="stage stage-pipeline" data-stage="03">
+      <div class="stage-head">
+        <span class="mono pill">STAGE&nbsp;03&nbsp;/&nbsp;PIPELINE</span>
+        <h2 class="stage-title">The <em>journey</em>, as a pipeline</h2>
+        <p class="stage-sub">Three roles, one continuous transformation — from research to regulated production.</p>
+      </div>
+
+      <ol class="pipeline">
+        <li class="pipeline-packet" aria-hidden="true"></li>
+        <li class="pipeline-packet p2" aria-hidden="true"></li>
+        <li class="pipeline-packet p3" aria-hidden="true"></li>
+        <li class="node-row reveal-up">
+          <div class="node-marker">
+            <span class="ring"></span>
+            <span class="core"></span>
+            <span class="node-id mono">NODE&nbsp;03</span>
+          </div>
+          <div class="node-card">
+            <div class="node-meta mono">
+              <span class="company">Canada Revenue Agency</span>
+              <span class="sep">·</span>
+              <span>Ottawa, CA</span>
+              <span class="sep">·</span>
+              <span class="when">Sep 2022 — Mar 2025</span>
+            </div>
+            <h3 class="node-title">Data Analyst &amp; Developer</h3>
+            <ul class="node-points">
+              <li>Architected ETL &amp; ML pipelines on <em>Python · Spark · Azure Databricks</em>, processing multi‑million‑row datasets and cutting reporting latency <strong>40%</strong> across 10+ stakeholder teams.</li>
+              <li>Migrated legacy reporting into <em>star‑schema dimensional models</em>; automated manual steps and dropped dashboard query runtime <strong>35%</strong> across 15+ KPIs.</li>
+              <li>Tuned SQL workloads with indexing, partitioning and query refactoring — reduced compute overhead <strong>30%</strong> while improving concurrency.</li>
+              <li>Built a fault‑tolerant ML serving layer (Flask API) with 6+ self‑healing models that auto‑retrain on <em>&gt;5% KL drift</em>, holding <strong>&gt;99.9%</strong> uptime via fallbacks.</li>
+              <li>Implemented role‑based access &amp; secure data handling aligned with federal compliance standards.</li>
+            </ul>
+            <ul class="chips small">
+              <li>Python</li><li>Spark</li><li>Azure&nbsp;Databricks</li><li>SQL</li><li>Power&nbsp;BI</li><li>Flask</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="node-row reveal-up">
+          <div class="node-marker">
+            <span class="ring"></span>
+            <span class="core"></span>
+            <span class="node-id mono">NODE&nbsp;02</span>
+          </div>
+          <div class="node-card">
+            <div class="node-meta mono">
+              <span class="company">University of Ottawa</span>
+              <span class="sep">·</span>
+              <span>Ottawa, CA</span>
+              <span class="sep">·</span>
+              <span class="when">May 2022 — Feb 2023</span>
+            </div>
+            <h3 class="node-title">Research Intern — Federated Learning</h3>
+            <ul class="node-points">
+              <li>Engineered a Hierarchical FL intrusion‑detection system over 1M+ real‑time datapoints across <strong>20+ distributed nodes</strong>, hitting <strong>20% faster</strong> convergence than centralized training.</li>
+              <li>Designed a privacy‑preserving sync protocol — <strong>25% less bandwidth</strong> for distributed updates while preserving model accuracy on live streams.</li>
+              <li>Built a streaming retraining pipeline that outperformed conventional baselines by <strong>&gt;12%</strong> in overall training speed.</li>
+            </ul>
+            <ul class="chips small">
+              <li>PyTorch</li><li>pySyft</li><li>Federated&nbsp;Learning</li><li>Kafka</li><li>Edge&nbsp;ML</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="node-row reveal-up">
+          <div class="node-marker">
+            <span class="ring"></span>
+            <span class="core"></span>
+            <span class="node-id mono">NODE&nbsp;01</span>
+          </div>
+          <div class="node-card">
+            <div class="node-meta mono">
+              <span class="company">Confederation of Indian Industry (CII)</span>
+              <span class="sep">·</span>
+              <span>New Delhi, IN</span>
+              <span class="sep">·</span>
+              <span class="when">Dec 2019 — Jun 2020</span>
+            </div>
+            <h3 class="node-title">Data Science Intern</h3>
+            <ul class="node-points">
+              <li>Built a predictive geospatial analytics model (ensemble of <strong>20+ ML models</strong>) — cut audit decision cycle time <strong>33%</strong> and improved high‑value project identification <strong>+10%</strong>.</li>
+              <li>Containerized analytics services with Docker and shipped REST APIs, accelerating release cycles <strong>25%</strong> across 5+ teams.</li>
+              <li>Led cost‑reduction work using an ANN‑based adaptive prediction model — <strong>60%</strong> lower operational cost, <strong>$15K/yr</strong> saved.</li>
+            </ul>
+            <ul class="chips small">
+              <li>Python</li><li>Docker</li><li>ANN</li><li>Geospatial&nbsp;ML</li><li>REST</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- STAGE 04 — PROJECTS                                            -->
+    <!-- ============================================================ -->
+    <section id="stage-04" class="stage stage-projects" data-stage="04">
+      <div class="stage-head">
+        <span class="mono pill">STAGE&nbsp;04&nbsp;/&nbsp;ARTIFACTS</span>
+        <h2 class="stage-title">Selected <em>projects</em></h2>
+        <p class="stage-sub">Production‑grade pipelines, modelling frameworks and retrieval infrastructure.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card reveal-up">
+          <div class="project-vis vis-warehouse" aria-hidden="true">
+            <svg viewBox="0 0 280 160" preserveAspectRatio="xMidYMid meet">
+              <defs>
+                <linearGradient id="gw1" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#2dd4ff"/><stop offset="1" stop-color="#10b981"/>
+                </linearGradient>
+                <linearGradient id="gw2" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#10b981" stop-opacity=".0"/>
+                  <stop offset=".5" stop-color="#10b981" stop-opacity=".9"/>
+                  <stop offset="1" stop-color="#10b981" stop-opacity=".0"/>
+                </linearGradient>
+              </defs>
+              <!-- source DB cylinder (left) -->
+              <g stroke="#2dd4ff" stroke-width="1.3" fill="none">
+                <ellipse cx="40" cy="40" rx="22" ry="6"/>
+                <path d="M18 40 V100"/><path d="M62 40 V100"/>
+                <ellipse cx="40" cy="100" rx="22" ry="6"/>
+                <ellipse cx="40" cy="60" rx="22" ry="6" opacity=".5"/>
+                <ellipse cx="40" cy="80" rx="22" ry="6" opacity=".5"/>
+              </g>
+              <text x="40" y="122" font-family="JetBrains Mono" font-size="8" fill="#8aa8b8" text-anchor="middle">mysql</text>
+              <text x="40" y="132" font-family="JetBrains Mono" font-size="7" fill="#54748a" text-anchor="middle">5M rows</text>
+
+              <!-- migration arrow / flow -->
+              <g>
+                <path d="M68 70 H212" stroke="rgba(125,211,252,.25)" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+                <rect x="68" y="68" width="144" height="4" fill="url(#gw2)">
+                  <animate attributeName="x" values="68;212;68" dur="3.2s" repeatCount="indefinite"/>
+                </rect>
+                <polygon points="210,66 218,70 210,74" fill="#10b981"/>
+              </g>
+              <text x="140" y="60" font-family="JetBrains Mono" font-size="7" fill="#34d399" text-anchor="middle">dbt · star-schema</text>
+
+              <!-- snowflake (right) -->
+              <g transform="translate(238 70)" stroke="url(#gw1)" stroke-width="1.4" fill="none" stroke-linecap="round">
+                <g>
+                  <line x1="-20" y1="0" x2="20" y2="0"/>
+                  <line x1="-10" y1="-17" x2="10" y2="17"/>
+                  <line x1="10" y1="-17" x2="-10" y2="17"/>
+                  <line x1="0" y1="-20" x2="0" y2="20" opacity=".5"/>
+                  <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+                </g>
+                <g opacity=".5">
+                  <line x1="-13" y1="-8" x2="13" y2="8"/>
+                  <line x1="13" y1="-8" x2="-13" y2="8"/>
+                  <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="30s" repeatCount="indefinite"/>
+                </g>
+              </g>
+              <text x="238" y="122" font-family="JetBrains Mono" font-size="8" fill="#8aa8b8" text-anchor="middle">snowflake</text>
+              <text x="238" y="132" font-family="JetBrains Mono" font-size="7" fill="#54748a" text-anchor="middle">↓40% latency</text>
+            </svg>
+          </div>
+          <header>
+            <span class="proj-tag mono">warehouse · migration</span>
+            <h3>Snowflake Data Warehouse Modernization</h3>
+          </header>
+          <p>Migrated <strong>5M+ rows</strong> from MySQL → Snowflake. Designed star‑schema dimensional models in dbt and tuned analytical workloads with clustering &amp; warehouse scaling.</p>
+          <div class="proj-result mono">
+            <span>↓ 40% latency</span><span>↓ 28% compute cost</span>
+          </div>
+          <ul class="chips small"><li>Snowflake</li><li>dbt</li><li>MySQL</li><li>SQL</li></ul>
+        </article>
+
+        <article class="project-card reveal-up">
+          <div class="project-vis vis-stream" aria-hidden="true">
+            <svg viewBox="0 0 280 160" preserveAspectRatio="xMidYMid meet">
+              <defs>
+                <linearGradient id="gs1" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#2dd4ff"/><stop offset="1" stop-color="#10b981"/>
+                </linearGradient>
+              </defs>
+              <!-- 3 node hubs -->
+              <g stroke="#2dd4ff" stroke-width="1.3" fill="rgba(8,22,46,.6)">
+                <circle cx="44" cy="80" r="20"/>
+                <circle cx="140" cy="80" r="20"/>
+                <circle cx="236" cy="80" r="20"/>
+              </g>
+              <!-- pulsing ring around middle (kafka throughput) -->
+              <circle cx="140" cy="80" r="24" fill="none" stroke="#10b981" stroke-width="1">
+                <animate attributeName="r" values="22;30;22" dur="1.8s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values=".7;0;.7" dur="1.8s" repeatCount="indefinite"/>
+              </circle>
+              <!-- node icons -->
+              <g fill="#67e8f9" font-family="JetBrains Mono" font-size="8" text-anchor="middle">
+                <text x="44" y="83">{ }</text>
+                <text x="140" y="83">→→</text>
+                <text x="236" y="83">❄</text>
+              </g>
+              <!-- flow lines -->
+              <g stroke="rgba(125,211,252,.35)" stroke-width="1.2" fill="none">
+                <path d="M64 80 H120"/><path d="M160 80 H216"/>
+              </g>
+              <!-- streaming packets -->
+              <g fill="#10b981">
+                <rect x="-3" y="-2" width="6" height="4" rx="1">
+                  <animateMotion path="M64 80 H120" dur="1.4s" repeatCount="indefinite"/>
+                </rect>
+                <rect x="-3" y="-2" width="6" height="4" rx="1" opacity=".7">
+                  <animateMotion path="M64 80 H120" dur="1.4s" begin=".35s" repeatCount="indefinite"/>
+                </rect>
+                <rect x="-3" y="-2" width="6" height="4" rx="1" opacity=".5">
+                  <animateMotion path="M64 80 H120" dur="1.4s" begin=".7s" repeatCount="indefinite"/>
+                </rect>
+              </g>
+              <g fill="#2dd4ff">
+                <rect x="-3" y="-2" width="6" height="4" rx="1">
+                  <animateMotion path="M160 80 H216" dur="1.4s" repeatCount="indefinite"/>
+                </rect>
+                <rect x="-3" y="-2" width="6" height="4" rx="1" opacity=".7">
+                  <animateMotion path="M160 80 H216" dur="1.4s" begin=".4s" repeatCount="indefinite"/>
+                </rect>
+                <rect x="-3" y="-2" width="6" height="4" rx="1" opacity=".5">
+                  <animateMotion path="M160 80 H216" dur="1.4s" begin=".8s" repeatCount="indefinite"/>
+                </rect>
+              </g>
+              <!-- CDC labels -->
+              <g font-family="JetBrains Mono" font-size="7.5" fill="#8aa8b8" text-anchor="middle">
+                <text x="44" y="118">mongodb</text>
+                <text x="140" y="118">kafka</text>
+                <text x="236" y="118">snowflake</text>
+              </g>
+              <g font-family="JetBrains Mono" font-size="7" fill="#54748a" text-anchor="middle">
+                <text x="44" y="130">CDC</text>
+                <text x="140" y="130">connect</text>
+                <text x="236" y="130">≤5min</text>
+              </g>
+              <!-- bottom progress meter -->
+              <g>
+                <rect x="40" y="144" width="200" height="3" rx="1.5" fill="rgba(125,211,252,.12)"/>
+                <rect x="40" y="144" width="60" height="3" rx="1.5" fill="url(#gs1)">
+                  <animate attributeName="width" values="30;200;30" dur="4s" repeatCount="indefinite"/>
+                </rect>
+              </g>
+            </svg>
+          </div>
+          <header>
+            <span class="proj-tag mono">streaming · CDC</span>
+            <h3>MongoDB → Kafka → Snowflake</h3>
+          </header>
+          <p>Real‑time ELT pipeline using MongoDB Change Streams and Kafka Connect with <em>idempotent transforms</em> and schema validation.</p>
+          <div class="proj-result mono">
+            <span>24h → &lt;5min refresh</span><span>schema‑safe</span>
+          </div>
+          <ul class="chips small"><li>MongoDB</li><li>Kafka</li><li>Snowflake</li><li>CDC</li></ul>
+        </article>
+
+        <article class="project-card reveal-up">
+          <div class="project-vis vis-secure" aria-hidden="true">
+            <svg viewBox="0 0 280 160" preserveAspectRatio="xMidYMid meet">
+              <defs>
+                <linearGradient id="gsh" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#2dd4ff"/><stop offset="1" stop-color="#10b981"/>
+                </linearGradient>
+                <radialGradient id="gscan" cx=".5" cy=".5" r=".5">
+                  <stop offset="0" stop-color="#10b981" stop-opacity=".55"/>
+                  <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+                </radialGradient>
+                <clipPath id="shieldClip">
+                  <path d="M140 20 L196 38 V82 C196 110 174 130 140 138 C106 130 84 110 84 82 V38 Z"/>
+                </clipPath>
+              </defs>
+              <!-- shield body -->
+              <path d="M140 20 L196 38 V82 C196 110 174 130 140 138 C106 130 84 110 84 82 V38 Z"
+                    fill="rgba(45,212,255,.04)" stroke="url(#gsh)" stroke-width="1.5"/>
+              <!-- horizontal scan lines inside shield -->
+              <g clip-path="url(#shieldClip)" stroke="rgba(125,211,252,.18)" stroke-width=".7">
+                <line x1="70" y1="40" x2="210" y2="40"/>
+                <line x1="70" y1="55" x2="210" y2="55"/>
+                <line x1="70" y1="70" x2="210" y2="70"/>
+                <line x1="70" y1="85" x2="210" y2="85"/>
+                <line x1="70" y1="100" x2="210" y2="100"/>
+                <line x1="70" y1="115" x2="210" y2="115"/>
+                <!-- moving scan beam -->
+                <rect x="70" y="24" width="140" height="8" fill="url(#gscan)">
+                  <animate attributeName="y" values="24;130;24" dur="3.2s" repeatCount="indefinite"/>
+                </rect>
+              </g>
+              <!-- lock -->
+              <g transform="translate(140 76)" stroke="#10b981" stroke-width="1.4" fill="none">
+                <rect x="-12" y="-2" width="24" height="20" rx="3" fill="rgba(16,185,129,.08)"/>
+                <path d="M-7 -2 V-10 a7 7 0 0 1 14 0 V-2"/>
+                <circle cx="0" cy="8" r="2" fill="#10b981"/>
+              </g>
+              <!-- masked PII pills (right side, animated) -->
+              <g transform="translate(228 30)" font-family="JetBrains Mono" font-size="6.5" fill="#8aa8b8">
+                <g transform="translate(0 0)">
+                  <rect x="-2" y="-7" width="44" height="10" rx="2" fill="rgba(8,22,46,.7)" stroke="rgba(125,211,252,.2)"/>
+                  <text x="20" y="0" text-anchor="middle">ssn:***</text>
+                </g>
+                <g transform="translate(0 18)">
+                  <rect x="-2" y="-7" width="44" height="10" rx="2" fill="rgba(8,22,46,.7)" stroke="rgba(125,211,252,.2)"/>
+                  <text x="20" y="0" text-anchor="middle">dob:***</text>
+                </g>
+                <g transform="translate(0 36)">
+                  <rect x="-2" y="-7" width="44" height="10" rx="2" fill="rgba(8,22,46,.7)" stroke="rgba(125,211,252,.2)"/>
+                  <text x="20" y="0" text-anchor="middle">eml:***</text>
+                </g>
+                <g transform="translate(0 54)">
+                  <rect x="-2" y="-7" width="44" height="10" rx="2" fill="rgba(8,22,46,.7)" stroke="rgba(125,211,252,.2)"/>
+                  <text x="20" y="0" text-anchor="middle">tax:***</text>
+                </g>
+                <animate attributeName="opacity" values=".4;1;.4" dur="2.6s" repeatCount="indefinite"/>
+              </g>
+              <!-- left audit log -->
+              <g transform="translate(10 30)" font-family="JetBrains Mono" font-size="6" fill="#34d399">
+                <text x="0" y="0">[ok] GRANT</text>
+                <text x="0" y="12">[ok] MASK</text>
+                <text x="0" y="24" fill="#67e8f9">[..] AUDIT</text>
+                <text x="0" y="36" fill="#34d399">[ok] LOG</text>
+                <animate attributeName="opacity" values=".5;1;.5" dur="2.2s" repeatCount="indefinite"/>
+              </g>
+            </svg>
+          </div>
+          <header>
+            <span class="proj-tag mono">governance · security</span>
+            <h3>Secure Data Governance &amp; Perf. Framework</h3>
+          </header>
+          <p>Role‑based access, PII masking, audit logging, and SQL workload optimization across Snowflake and MongoDB.</p>
+          <div class="proj-result mono">
+            <span>↑ 35% query perf.</span><span>RBAC + audit</span>
+          </div>
+          <ul class="chips small"><li>RBAC</li><li>PII&nbsp;Masking</li><li>Snowflake</li><li>MongoDB</li></ul>
+        </article>
+
+        <article class="project-card reveal-up">
+          <div class="project-vis vis-rag" aria-hidden="true">
+            <svg viewBox="0 0 280 160" preserveAspectRatio="xMidYMid meet">
+              <defs>
+                <radialGradient id="grg" cx=".5" cy=".5" r=".5">
+                  <stop offset="0" stop-color="#2dd4ff" stop-opacity=".55"/>
+                  <stop offset="1" stop-color="#2dd4ff" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <!-- central query node with halo -->
+              <circle cx="140" cy="80" r="30" fill="url(#grg)">
+                <animate attributeName="r" values="24;36;24" dur="2.4s" repeatCount="indefinite"/>
+              </circle>
+              <circle cx="140" cy="80" r="10" fill="rgba(16,185,129,.18)" stroke="#10b981" stroke-width="1.4"/>
+              <text x="140" y="83" font-family="JetBrains Mono" font-size="8" fill="#34d399" text-anchor="middle">q</text>
+
+              <!-- 8 embedding satellites with edges -->
+              <g stroke="rgba(125,211,252,.45)" stroke-width=".9" fill="none">
+                <line x1="140" y1="80" x2="60" y2="30"/>
+                <line x1="140" y1="80" x2="220" y2="34"/>
+                <line x1="140" y1="80" x2="42" y2="96"/>
+                <line x1="140" y1="80" x2="244" y2="100"/>
+                <line x1="140" y1="80" x2="94" y2="134"/>
+                <line x1="140" y1="80" x2="188" y2="136"/>
+                <line x1="140" y1="80" x2="80" y2="66"/>
+                <line x1="140" y1="80" x2="206" y2="108"/>
+              </g>
+              <!-- satellites -->
+              <g fill="#2dd4ff">
+                <circle cx="60" cy="30" r="3"><animate attributeName="r" values="2;4;2" dur="2.1s" repeatCount="indefinite"/></circle>
+                <circle cx="220" cy="34" r="3"><animate attributeName="r" values="2;4;2" dur="2.4s" begin=".3s" repeatCount="indefinite"/></circle>
+                <circle cx="42" cy="96" r="3"><animate attributeName="r" values="2;4;2" dur="2.7s" begin=".6s" repeatCount="indefinite"/></circle>
+                <circle cx="244" cy="100" r="3"><animate attributeName="r" values="2;4;2" dur="2.0s" begin=".9s" repeatCount="indefinite"/></circle>
+                <circle cx="94" cy="134" r="3"><animate attributeName="r" values="2;4;2" dur="2.5s" begin="1.1s" repeatCount="indefinite"/></circle>
+                <circle cx="188" cy="136" r="3"><animate attributeName="r" values="2;4;2" dur="2.3s" begin="1.3s" repeatCount="indefinite"/></circle>
+                <circle cx="80" cy="66" r="3"><animate attributeName="r" values="2;4;2" dur="2.2s" begin="1.5s" repeatCount="indefinite"/></circle>
+                <circle cx="206" cy="108" r="3"><animate attributeName="r" values="2;4;2" dur="2.6s" begin="1.7s" repeatCount="indefinite"/></circle>
+              </g>
+              <!-- particles flying INTO the center (retrieval) -->
+              <g fill="#10b981">
+                <circle r="2"><animateMotion path="M60 30 L140 80" dur="1.8s" repeatCount="indefinite"/></circle>
+                <circle r="2"><animateMotion path="M244 100 L140 80" dur="1.9s" begin=".4s" repeatCount="indefinite"/></circle>
+                <circle r="2"><animateMotion path="M94 134 L140 80" dur="1.7s" begin=".7s" repeatCount="indefinite"/></circle>
+                <circle r="2"><animateMotion path="M188 136 L140 80" dur="2.1s" begin="1s" repeatCount="indefinite"/></circle>
+              </g>
+              <!-- corner labels -->
+              <g font-family="JetBrains Mono" font-size="7" fill="#54748a">
+                <text x="10" y="16">FAISS · dim=768</text>
+                <text x="270" y="152" text-anchor="end">top_k=8</text>
+              </g>
+            </svg>
+          </div>
+          <header>
+            <span class="proj-tag mono">retrieval · RAG</span>
+            <h3>Vector DB + RAG Infrastructure</h3>
+          </header>
+          <p>FAISS‑based retrieval pipeline integrating structured and unstructured data via automated embedding &amp; retrieval workflows.</p>
+          <div class="proj-result mono">
+            <span>↓ 60% insight retrieval time</span>
+          </div>
+          <ul class="chips small"><li>FAISS</li><li>RAG</li><li>LLM</li><li>Embeddings</li></ul>
+        </article>
+
+      </div>
+
+      <!-- Education + certs row -->
+      <div class="edu-row">
+        <div class="edu-card reveal-up">
+          <span class="mono dim small">EDUCATION</span>
+          <h3>MSc, Computer Science — Applied AI</h3>
+          <p class="edu-meta">University of Ottawa · Sep 2021 — Jun 2023</p>
+          <div class="edu-grid">
+            <div class="gpa">
+              <em class="gpa-num">9.55</em><span class="mono dim">/10 · GPA</span>
+            </div>
+            <ul class="edu-points">
+              <li>Teaching Assistant — Introduction to Data Science (OLAP, mining, dashboards)</li>
+              <li>Supervised AI course for <strong>120+ students</strong>; emphasis on CNN &amp; neural networks</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cert-card reveal-up">
+          <span class="mono dim small">CERTIFICATIONS</span>
+          <ul class="cert-list">
+            <li><span class="dot-tick"></span>Professional Scrum Master (PSM‑I)</li>
+            <li><span class="dot-tick"></span>Microsoft Azure AI Fundamentals (AI‑900)</li>
+            <li><span class="dot-tick"></span>Microsoft Azure Fundamentals (AZ‑900)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- STAGE 05 — CONTACT / SERVE                                     -->
+    <!-- ============================================================ -->
+    <section id="stage-05" class="stage stage-contact" data-stage="05">
+      <div class="stage-meta">
+        <span class="mono pill">STAGE&nbsp;05&nbsp;/&nbsp;SERVE</span>
+        <span class="mono dim">downstream consumer · you</span>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-copy">
+          <h2 class="stage-title">Let's <em>open a channel</em>.</h2>
+          <p class="stage-sub">Available for senior data engineering, analytics &amp; ML platform roles —
+            and the occasional weekend pipeline.</p>
+        </div>
+
+        <ul class="contact-list">
+          <li>
+            <span class="mono dim">email</span>
+            <a href="mailto:paritosh.pal17@gmail.com">paritosh.pal17@gmail.com</a>
+          </li>
+          <li>
+            <span class="mono dim">phone</span>
+            <a href="tel:+14379988800">+1&nbsp;437&nbsp;998&nbsp;8800</a>
+          </li>
+          <li>
+            <span class="mono dim">linkedin</span>
+            <a href="https://linkedin.com/in/datascientistpps/" target="_blank" rel="noopener">/in/datascientistpps</a>
+          </li>
+          <li>
+            <span class="mono dim">location</span>
+            <span>Toronto &middot; Ottawa, Canada</span>
+          </li>
+        </ul>
+      </div>
+
+      <footer class="foot">
+        <span class="mono dim">© 2026 · paritosh pal singh</span>
+        <span class="mono dim">built with html, css &amp; a small canvas</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
